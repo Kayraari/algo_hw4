@@ -7,6 +7,8 @@ public class minHeap {
         size =0;
     }
 
+    //update ekleyelim.
+
     int index= heap.length-1;
 
     void insert(Stock s, int value){
