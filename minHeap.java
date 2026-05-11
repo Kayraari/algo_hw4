@@ -9,7 +9,7 @@ public class minHeap {
 
     //update ekleyelim.
 
-
+//
 
     void insert(String name, int price){
         Stock s = new Stock(name,price);
